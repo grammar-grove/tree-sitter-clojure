@@ -228,7 +228,7 @@ const SYMBOL =
                 repeat(SYMBOL_BODY)));
 
 module.exports = grammar({
-  name: 'clojure',
+  name: 'clojure_orchard',
 
   extras: $ =>
   [],
