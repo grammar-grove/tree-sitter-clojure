@@ -1,41 +1,14 @@
-# tree-sitter-clojure
+# tree-sitter-clojure-orchard
 
-A tree-sitter grammar for Clojure and ClojureScript
+[![crates][crates]](https://crates.io/crates/tree-sitter-clojure-orchard)
+[![pypi][pypi]](https://pypi.org/project/tree-sitter-clojure-orchard)
 
-## What the Repository Provides
+This is a fork of the [tree-sitter-clojure](https://github.com/sogaiu/tree-sitter-clojure) grammar.
 
-This repository provides some files used to create various artifacts
-(e.g. dynamic libraries) used for handling Clojure and ClojureScript
-source code via tree-sitter.
+Note that unlike upstream, generated files are not checked into git, so you need to run `tree-sitter generate` after cloning this repository.
+Generated files are also available in the archives found in releases.
 
-Please see the [what and why document](doc/what-and-why.md) for
-detailed information.
+Contributions are welcome, so are co-maintainers.
 
-## Potential Changes
-
-Changes may occur because:
-
-1. There may be unanticipated important use cases we may want to
-   account for
-2. The grammar depends on tree-sitter which remains in flux (and is
-   still pre 1.0)
-3. It's possible we missed something or got something wrong about
-   Clojure and we might want to remedy that
-
-Note that previously tagged versions may work fine depending on the
-use case.  See the [changelog](CHANGELOG.md) for details.
-
-## Other Documents
-
-There are some documents in the [`doc` directory](doc/) covering
-topics such as:
-
-* [Scope](doc/scope.md)
-* [Limits](doc/limits.md)
-* [Testing](doc/testing.md)
-* [Uses](doc/use.md)
-
-## Acknowledgments
-
-Please see the [credits](doc/credits.md).
-
+[crates]: https://img.shields.io/crates/v/tree-sitter-clojure-orchard?logo=clojure
+[pypi]: https://img.shields.io/pypi/v/tree-sitter-clojure-orchard?logo=pypi&logoColor=ffd242
