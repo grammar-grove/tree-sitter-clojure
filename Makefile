@@ -4,7 +4,7 @@ endif
 
 LANGUAGE_NAME := tree-sitter-clojure-orchard
 HOMEPAGE_URL := https://codeberg.org/grammar-orchard/tree-siter-clojure-orchard
-VERSION := 0.1.0
+VERSION := 0.2.0
 
 # repository
 SRC_DIR := src
