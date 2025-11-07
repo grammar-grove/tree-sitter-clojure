@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.13)
 project(tree-sitter-clojure-orchard
         VERSION "0.2.0"
         DESCRIPTION "Parser for Clojure files"
-        HOMEPAGE_URL "https://codeberg.org/grammar-orchard/tree-siter-clojure-orchard"
+        HOMEPAGE_URL "https://codeberg.org/grammar-orchard/tree-sitter-clojure-orchard"
         LANGUAGES C)
 
 option(BUILD_SHARED_LIBS "Build using shared libraries" ON)

@@ -1,4 +1,4 @@
-module codeberg.org/grammar-orchard/tree-siter-clojure-orchard
+module codeberg.org/grammar-orchard/tree-sitter-clojure-orchard
 
 go 1.22
 
