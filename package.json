@@ -1,6 +1,6 @@
 {
   "name": "tree-sitter-clojure-orchard",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Parser for Clojure files",
   "repository": "https://codeberg.org/grammar-orchard/tree-sitter-clojure-orchard",
   "license": "MIT",
