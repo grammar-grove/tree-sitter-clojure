@@ -80,6 +80,8 @@ jobs:
 
       # NPM publishing
 
+      - name: Install emscripten
+        run: apt-get install -y emscripten
       - name: Publish on npm
         run: |
           echo "//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}" > ~/.npmrc
