@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.13)
 
 project(tree-sitter-clojure-orchard
-        VERSION "0.2.4"
+        VERSION "0.2.5"
         DESCRIPTION "Parser for Clojure files"
         HOMEPAGE_URL "https://codeberg.org/grammar-orchard/tree-sitter-clojure-orchard"
         LANGUAGES C)
