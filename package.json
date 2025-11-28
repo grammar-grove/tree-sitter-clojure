@@ -3,9 +3,9 @@
   "version": "0.2.4",
   "description": "Parser for Clojure files",
   "repository": "https://codeberg.org/grammar-orchard/tree-sitter-clojure-orchard",
-  "license": "MIT",
+  "license": "CC0",
   "author": {
-    "name": "a"
+    "name": "sogaiu"
   },
   "main": "bindings/node",
   "types": "bindings/node",
