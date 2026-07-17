@@ -227,7 +227,7 @@ const SYMBOL =
       token(seq(SYMBOL_HEAD,
                 repeat(SYMBOL_BODY)));
 
-module.exports = grammar({
+export default grammar({
   name: 'clojure_orchard',
 
   extras: $ =>
