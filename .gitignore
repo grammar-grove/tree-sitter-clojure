@@ -49,7 +49,19 @@ zig-out/
 *.tgz
 *.zip
 
-# Tree-sitter generated files
+# Tree-sitter generated files (generated in the CI)
 src/parser.c
 src/*.json
 src/tree_sitter/*
+
+# Tree-sitter bindings files (generated for releases in the CI)
+CMakeLists.txt
+Cargo.toml
+Makefile
+Package.swift
+binding.gyp
+bindings/
+go.mod
+package.json
+pyproject.toml
+setup.py
