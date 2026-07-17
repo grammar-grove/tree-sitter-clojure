@@ -24,7 +24,7 @@
     ],
     "links": {
       "repository": "https://codeberg.org/grammar-orchard/tree-sitter-clojure-orchard",
-      "upstream": "foo"
+      "upstream": "https://github.com/sogaiu/tree-sitter-clojure"
     }
   },
   "bindings": {
