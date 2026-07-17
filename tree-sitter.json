@@ -14,7 +14,7 @@
     }
   ],
   "metadata": {
-    "version": "0.2.6",
+    "version": "0.2.7",
     "license": "CC0",
     "description": "Parser for Clojure files",
     "authors": [
@@ -23,7 +23,8 @@
       }
     ],
     "links": {
-      "repository": "https://codeberg.org/grammar-orchard/tree-sitter-clojure-orchard"
+      "repository": "https://codeberg.org/grammar-orchard/tree-sitter-clojure-orchard",
+      "upstream": "foo"
     }
   },
   "bindings": {
