@@ -13,6 +13,7 @@ You can obtain this parser in various formats:
 * as a Rust crate: `cargo add tree-sitter-clojure-orchard`
 * as a Python package: `pip install tree-sitter-clojure-orchard`
 * as an NPM package: `npm install tree-sitter-clojure-orchard`
+* As a Git repository with check-in generated files, via the [GitHub mirror](https://github.com/grammar-orchard/tree-sitter-clojure-orchard)
 
 ### Contributing
 
@@ -24,7 +25,7 @@ If you want to use it via bindings, you'll also need to run `tree-sitter init`.
 
 ### Origin
 
-This project was forked from https://github.com/sogaiu/tree-sitter-clojure, to [ease the use and collaboration](https://codeberg.org/grammar-orchard) on this grammar
+This project was forked from https://github.com/sogaiu/tree-sitter-clojure, to [ease the use of and collaboration on this grammar](https://codeberg.org/grammar-orchard#for-contributors).
 
 [crates]: https://img.shields.io/crates/v/tree-sitter-clojure-orchard?logo=rust
 [pypi]: https://img.shields.io/pypi/v/tree-sitter-clojure-orchard?logo=pypi&logoColor=ffd242
