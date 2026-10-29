@@ -14,7 +14,7 @@
     }
   ],
   "metadata": {
-    "version": "0.2.8",
+    "version": "0.2.9",
     "license": "CC0-1.0",
     "description": "Parser for Clojure files",
     "authors": [
