@@ -2205,11 +2205,6 @@
     }
   },
   {
-    "type": "str_lit",
-    "named": true,
-    "fields": {}
-  },
-  {
     "type": "sym_lit",
     "named": true,
     "fields": {
@@ -3473,6 +3468,10 @@
   },
   {
     "type": "num_lit",
+    "named": true
+  },
+  {
+    "type": "str_lit",
     "named": true
   },
   {

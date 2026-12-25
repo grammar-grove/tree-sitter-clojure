@@ -114,6 +114,11 @@ const STRING = token(
   seq('"', repeat(regex('[^"\\\\]')), repeat(seq("\\", regex("."), repeat(regex('[^"\\\\]')))), '"'),
 );
 
+// A regex keeps its backslashes, so one may also end a line
+const REGEX = token(
+  seq('"', repeat(regex('[^"\\\\]')), repeat(seq("\\", regex(".|\r|\n"), repeat(regex('[^"\\\\]')))), '"'),
+);
+
 // XXX: better to match \o378 as a single item
 const OCTAL_CHAR = seq("o", choice(seq(DIGIT, DIGIT, DIGIT), seq(DIGIT, DIGIT), DIGIT));
 
@@ -319,7 +324,7 @@ export default grammar({
 
     anon_fn_lit: ($) => seq(repeat($._metadata_lit), field("marker", "#"), $._bare_list_lit),
 
-    regex_lit: ($) => seq(field("marker", "#"), STRING),
+    regex_lit: ($) => seq(field("marker", "#"), REGEX),
 
     read_cond_lit: ($) =>
       seq(

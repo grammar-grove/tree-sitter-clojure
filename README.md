@@ -20,8 +20,10 @@ pins it by commit. Versions are GitHub tags and releases; it is not published to
 
 ## Known limitations
 
-- A NUL byte inside a string leaves an `ERROR` node.
-- Metadata before a parameter list, as in `(defn f ^String [x])`, belongs to the vector, not to the function.
+- A NUL byte inside a string leaves an `ERROR` node: tree-sitter's generated lexer never matches NUL with a negated
+  character class, which is how the string's contents are written.
+- Metadata before a parameter list, as in `(defn f ^String [x])`, belongs to the vector, not to the function. This is
+  what the Clojure reader does: metadata attaches to the form that follows it.
 
 ## Develop
 
