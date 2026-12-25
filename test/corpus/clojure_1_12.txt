@@ -1,0 +1,42 @@
+====================
+Clojure 1.12 syntax
+====================
+
+(def a String/1)
+(map ^[long] Math/abs xs)
+(Integer/.toString 1)
+(String/new "a")
+
+---
+
+(source
+  (list_lit
+    (sym_lit
+      (sym_name))
+    (sym_lit
+      (sym_name))
+    (sym_lit
+      (sym_ns)
+      (sym_name)))
+  (list_lit
+    (sym_lit
+      (sym_name))
+    (sym_lit
+      (meta_lit
+        (vec_lit
+          (sym_lit
+            (sym_name))))
+      (sym_ns)
+      (sym_name))
+    (sym_lit
+      (sym_name)))
+  (list_lit
+    (sym_lit
+      (sym_ns)
+      (sym_name))
+    (num_lit))
+  (list_lit
+    (sym_lit
+      (sym_ns)
+      (sym_name))
+    (str_lit)))
